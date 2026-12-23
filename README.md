@@ -10,7 +10,7 @@ Meu plano maligno? Você não pagar nada.
 
 ## Status atual: código-fonte publicado, download em preparação 🚧
 
-O código-fonte do BUGjoy 1.0.1 já está aqui, aberto e gratuito. O **instalador e o ZIP para baixar ainda não foram publicados**: eles vêm depois do build no PC, dos testes no Windows com controles e Bluetooth, das conferências de licenças de terceiros e dos hashes de verificação. Quando estiver pronto e testado, o download aparece na página **Releases** deste repositório — sem prometer data, para não entregar nada quebrado. Nesta primeira publicação vão os arquivos de texto/código; os arquivos binários da interface (fontes e arte do Robin Bug) ainda serão incluídos, então a compilação completa pelo `build.ps1` só fecha depois dessa etapa (veja "Para quem quer compilar" abaixo).
+O código-fonte do BUGjoy 1.0.1 já está aqui, aberto e gratuito. O **instalador e o ZIP para baixar ainda não foram publicados**: eles vêm depois do build no PC, dos testes no Windows com controles e Bluetooth, das conferências de licenças de terceiros e dos hashes de verificação. Quando estiver pronto e testado, o download aparece na página **Releases** deste repositório — sem prometer data, para não entregar nada quebrado. O código completo, incluindo fontes e arte da interface, já está neste repositório (veja "Para quem quer compilar" abaixo).
 
 ## Como vai ser a instalação (quando a release sair)
 
