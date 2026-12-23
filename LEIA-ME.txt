@@ -1,0 +1,52 @@
+BUGjoy 1.0.1 — controles de PS3 e PS4 no PC, com volante por movimento
+por Robin Bug — @eusourobinbug
+=====================================================================
+
+COMO USAR
+1. Abra BUGjoy-Instalador-1.0.1.exe e clique em "Instalar" (não precisa de
+   administrador). Ele cria o ícone na Área de Trabalho e no Menu Iniciar.
+   Para remover: Configurações > Aplicativos > BUGjoy > Desinstalar.
+   (Ou use o ZIP: extraia numa pasta e abra BUGjoy.exe.)
+2. Na primeira vez aparece "Bem-vindo": escolha PS4/PS5 e/ou PS3 e clique em
+   "Instalar e começar". O Windows pede permissão de administrador UMA vez.
+   O BUGjoy baixa os drivers oficiais do GitHub dos autores, confere a
+   hash SHA-256/SHA-512 de cada um e instala tudo em silêncio.
+3. Se pedir, reinicie o PC. Depois é só conectar o controle e jogar.
+
+O QUE TEM
+- Início: controles conectados, bateria, analógicos e botões ao vivo.
+- Volante: gire o controle como um volante (DualShock 4: giroscópio +
+  acelerômetro fundidos; DualShock 3: acelerômetro). Calibração em 2 cliques,
+  zona morta, anti-zona-morta, precisão no centro, suavização adaptativa,
+  pedais no R2/L2 ou no analógico, vibração no fim do curso.
+  Atalhos: L3+R3 (segurar) centraliza · PS+R1 liga/desliga o volante.
+- Configurar controle: perfis, saída Xbox 360 ou DualShock 4, zona morta e
+  curvas dos analógicos, gatilhos (incl. gatilho instantâneo), remapear
+  botões, turbo, giroscópio como mouse ou analógico, touchpad como mouse,
+  cor da luz (ou pela bateria), força da vibração, troca de perfil por jogo.
+- Testar: desenho do controle com botões acendendo, analógicos (o que o
+  controle lê x o que o jogo recebe), gatilhos, sensores e touchpad.
+- Bluetooth: liga o Bluetooth, procura e pareia o DualShock 4/DualSense
+  sozinho (sem PIN), esquece pareamentos. DualShock 3: com o BthPS3, basta
+  ligar no cabo uma vez que o endereço do PC é gravado no controle.
+  Atenção: adaptadores Bluetooth "CSR" genéricos falsificados (endereço
+  00:1A:7D:DA:71:...) não informam o nome do DS3 e o BthPS3 recusa a
+  conexão. Para esses, use "Bluetooth dedicado ao controle" na aba
+  Bluetooth: o BUGjoy assume o adaptador (driver WinUSB do próprio
+  Windows) e conversa direto com o DS3, como o ScpToolkit fazia. Enquanto
+  ativo, o adaptador serve só para os controles; "Devolver o Bluetooth ao
+  Windows" desfaz tudo. O DS3 pelo cabo funciona com qualquer adaptador.
+- Drivers: detecta os controles no PC e instala o que falta.
+- Ajustes: iniciar com o Windows, bandeja, modo exclusivo (HidHide),
+  servidor DSU (giroscópio para Cemu, Ryujinx, Dolphin, Citra, Yuzu, PCSX2...
+  use servidor 127.0.0.1 porta 26760), PS+OPTIONS desliga controle sem fio.
+
+DRIVERS USADOS (de terceiros, baixados dos autores; licenças próprias,
+listadas em THIRD_PARTY_NOTICES.md)
+- ViGEmBus 1.22.0 ... controle virtual Xbox 360 / DualShock 4
+- HidHide 1.5.230 ... esconde o controle original (sem comandos em dobro)
+- DsHidMini 3.28.0 .. DualShock 3 por cabo e Bluetooth (o BUGjoy deixa no modo SXS)
+- BthPS3 3.2.1 ...... Bluetooth do Windows aceitar o DualShock 3
+- .NET Desktop Runtime 10 (só com o DsHidMini)
+
+Problemas? Registros em %APPDATA%\BUGjoy\bugjoy.log (Ajustes > Abrir pasta de registros).

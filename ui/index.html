@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BUGjoy</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+    <symbol id="i-wheel" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/><path d="M3.5 10.5h6M14.5 10.5h6M12 14.5V21"/></symbol>
+    <symbol id="i-pad" viewBox="0 0 24 24"><path d="M6 8h12a4 4 0 0 1 4 4v3a3 3 0 0 1-5.4 1.8L15 15H9l-1.6 1.8A3 3 0 0 1 2 15v-3a4 4 0 0 1 4-4z"/><path d="M7 11v3M5.5 12.5h3M15.5 12h.01M18 13.5h.01"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></symbol>
+    <symbol id="i-test" viewBox="0 0 24 24"><path d="M3 12h4l3-8 4 16 3-8h4"/></symbol>
+    <symbol id="i-bt" viewBox="0 0 24 24"><path d="M7 7l10 10-5 5V2l5 5L7 17"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></symbol>
+    <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9z"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+    <symbol id="i-rotate" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></symbol>
+    <symbol id="i-power" viewBox="0 0 24 24"><path d="M18.4 6.6a9 9 0 1 1-12.8 0M12 2v10"/></symbol>
+    <symbol id="i-vib" viewBox="0 0 24 24"><rect x="7" y="4" width="10" height="16" rx="2"/><path d="M3 9v6M21 9v6"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14"/></symbol>
+    <symbol id="i-usb" viewBox="0 0 24 24"><path d="M12 2v14M9 5l3-3 3 3M7 10v3l5 3M17 8v3l-5 3"/><circle cx="12" cy="19" r="2.5"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></symbol>
+  </defs>
+</svg>
+
+<div class="app">
+  <aside>
+    <div class="logo">
+      <svg width="38" height="38" viewBox="0 0 34 34"><rect x="1" y="1" width="32" height="32" rx="9" fill="none" stroke="var(--red)" stroke-width="2"/><path d="M10 14h3M21 14h3" stroke="var(--blue)" stroke-width="2.6" stroke-linecap="round"/><path d="M10 20c3 4 11 4 14 0" fill="none" stroke="var(--red)" stroke-width="2.6" stroke-linecap="round"/></svg>
+      <div><b>BUG<span>joy</span></b><small>PS3 &amp; PS4 no PC</small></div>
+    </div>
+    <nav id="nav">
+      <button data-page="home" class="on"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-home"/></svg>Início<span class="dot"></span></button>
+      <button data-page="wheel"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-wheel"/></svg>Volante<span class="dot"></span></button>
+      <button data-page="profile"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-sliders"/></svg>Configurar controle<span class="dot"></span></button>
+      <button data-page="test"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-test"/></svg>Testar<span class="dot"></span></button>
+      <button data-page="bt"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-bt"/></svg>Bluetooth<span class="dot"></span></button>
+      <button data-page="drivers"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-download"/></svg>Drivers<span class="dot"></span></button>
+      <button data-page="settings"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-gear"/></svg>Ajustes<span class="dot"></span></button>
+    </nav>
+    <div class="side-foot" id="sideFoot">BUGjoy <b class="num" id="ver">1.0</b><br>por Robin <span style="color:var(--red)">Bug</span> — @eusourobinbug</div>
+  </aside>
+
+  <div class="main">
+    <header class="top">
+      <h1 id="pageTitle">Início</h1>
+      <div class="profile-chip" title="Perfil ativo">
+        <span class="label">Perfil</span>
+        <select id="profileSel" aria-label="Perfil ativo"></select>
+        <span class="badge b-blue" id="autoBadge" style="display:none">auto</span>
+      </div>
+      <button class="icon-btn" id="themeBtn" aria-label="Alternar tema"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><use href="#i-sun"/></svg></button>
+    </header>
+
+    <div class="scroll">
+      <!-- ================= INÍCIO ================= -->
+      <section class="page on" id="p-home">
+        <div id="homeBanners"></div>
+        <div class="card hero">
+          <div class="label">Status</div>
+          <h2 id="heroTitle">Procurando controles…</h2>
+          <p class="muted" id="heroSub">Conecte um DualShock 3 ou DualShock 4 por cabo ou Bluetooth.</p>
+          <div class="badges" id="heroBadges" style="margin-top:10px"></div>
+          <div class="stats">
+            <div class="stat"><span class="label">Controles</span><span class="v" id="stPads">0</span><small>conectados agora</small></div>
+            <div class="stat"><span class="label">Saída</span><span class="v" id="stOut">—</span><small>o que os jogos veem</small></div>
+            <div class="stat"><span class="label">Emuladores</span><span class="v" id="stDsu">0</span><small>usando o movimento (DSU)</small></div>
+            <div class="stat"><span class="label">Volante</span><span class="v" id="stWheel">off</span><small>modo do giroscópio</small></div>
+          </div>
+        </div>
+        <div class="grid3">
+          <button class="pbtn blue" data-go="wheel"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><use href="#i-wheel"/></svg><div><b>Volante</b><small>Gire o controle para dirigir</small></div></button>
+          <button class="pbtn" data-go="profile"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><use href="#i-sliders"/></svg><div><b>Configurar</b><small>Botões, analógicos, luz, vibração</small></div></button>
+          <button class="pbtn red" data-go="bt"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><use href="#i-bt"/></svg><div><b>Sem fio</b><small>Parear pelo Bluetooth</small></div></button>
+        </div>
+        <div class="label" style="margin-top:6px">Controles conectados</div>
+        <div class="pads" id="pads"></div>
+      </section>
+
+      <!-- ================= VOLANTE ================= -->
+      <section class="page" id="p-wheel">
+        <div class="card hero">
+          <div class="wheel-stage">
+            <div>
+              <div class="wheel" id="wheelViz">
+                <svg viewBox="0 0 200 200" id="wheelSvg">
+                  <circle cx="100" cy="100" r="88" fill="none" stroke="var(--line)" stroke-width="16"/>
+                  <circle cx="100" cy="100" r="88" fill="none" stroke="var(--blue)" stroke-width="3" opacity=".55"/>
+                  <rect x="94" y="6" width="12" height="18" rx="3" fill="var(--red)"/>
+                  <path d="M22 92h52M126 92h52M100 126v62" stroke="var(--line)" stroke-width="14" stroke-linecap="round"/>
+                  <circle cx="100" cy="100" r="30" fill="var(--surface2)" stroke="var(--line)" stroke-width="3"/>
+                  <path d="M88 96h6M106 96h6" stroke="var(--blue)" stroke-width="3" stroke-linecap="round"/>
+                  <path d="M88 105c4 5 20 5 24 0" fill="none" stroke="var(--red)" stroke-width="3" stroke-linecap="round"/>
+                </svg>
+                <div class="deg" id="wheelDeg">0°</div>
+              </div>
+            </div>
+            <div>
+              <div class="card-head" style="margin-bottom:6px"><h2>Modo volante</h2><button class="switch" id="wheelToggle" aria-label="Ativar volante"></button></div>
+              <p class="muted" id="wheelHint">Segure o controle como um volante e gire. Funciona com o DualShock 4 (giroscópio + acelerômetro) e com o DualShock 3 (acelerômetro).</p>
+              <div class="label" style="margin-top:14px">Direção enviada ao jogo</div>
+              <div style="display:flex;align-items:center;gap:10px;margin-top:6px"><div class="steer" style="flex:1"><div id="steerBar"></div></div><b class="num" id="steerPct" style="width:62px;text-align:right">0%</b></div>
+              <div class="pedals">
+                <div class="pedal"><span class="label">Acelerador</span> <b class="num" id="gasPct">0%</b><div class="bar"><div id="gasBar"></div></div></div>
+                <div class="pedal brake"><span class="label">Freio</span> <b class="num" id="brakePct">0%</b><div class="bar"><div id="brakeBar"></div></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="steps">
+          <button class="pbtn blue next" id="calCenter"><span class="stepn">1</span><div><b>Centralizar</b><small>Segure o controle reto, na posição de dirigir, e clique.</small></div></button>
+          <button class="pbtn red" id="calRight"><span class="stepn">2</span><div><b>Definir giro máximo</b><small>Gire para a direita até onde quer esterço total e clique.</small></div></button>
+        </div>
+        <div class="grid2">
+          <div class="card" id="wheelSettings"><div class="label">Sensação do volante</div></div>
+          <div class="card" id="wheelSettings2"><div class="label">Pedais e saída</div></div>
+        </div>
+        <div class="card">
+          <div class="label">Atalhos no controle e dicas</div>
+          <div class="tip"><kbd>L3 + R3</kbd><span>segure 0,6 s para <b>centralizar</b> o volante a qualquer momento (o controle vibra).</span></div>
+          <div class="tip"><kbd>PS + R1</kbd><span>segure para <b>ligar/desligar</b> o volante sem sair do jogo.</span></div>
+          <div class="tip"><kbd>Jogo</kbd><span>No jogo, deixe a <b>zona morta da direção em 0</b> e a saturação em 100%. Use a anti-zona-morta do BUGjoy se o carro demorar a responder no começo do giro.</span></div>
+          <div class="tip"><kbd>Saída</kbd><span>O volante sai como o <b>analógico esquerdo</b> de um controle Xbox 360 — funciona em Forza, F1, Assetto Corsa, Euro Truck, GTA, Need for Speed e quase todo jogo com suporte a controle.</span></div>
+        </div>
+      </section>
+
+      <!-- ================= PERFIL ================= -->
+      <section class="page" id="p-profile">
+        <div class="card">
+          <div class="card-head">
+            <h2 style="flex:none">Perfil</h2>
+            <input class="inp" id="profName" style="flex:1;max-width:320px" aria-label="Nome do perfil">
+            <div style="flex:1"></div>
+            <button class="btn" id="profNew"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><use href="#i-plus"/></svg>Novo</button>
+            <button class="btn" id="profDup"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><use href="#i-copy"/></svg>Duplicar</button>
+            <button class="btn danger" id="profDel"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><use href="#i-trash"/></svg>Excluir</button>
+          </div>
+          <div class="set"><div>Saída para os jogos<small>Xbox 360 funciona em quase tudo. DualShock 4 mostra botões de PlayStation e envia giroscópio (Steam, emuladores).</small></div><div class="seg" id="outSeg"></div></div>
+          <div class="set"><div>Trocar perfil sozinho<small>Quando um destes jogos estiver na tela, este perfil liga automaticamente. Ex.: <span class="mono">ForzaHorizon5.exe</span></small></div>
+            <div style="display:flex;gap:6px"><input class="inp" id="gameInp" placeholder="jogo.exe" style="min-width:180px"><button class="btn" id="gameAdd">Adicionar</button></div></div>
+          <div class="tags" id="gameTags"></div>
+        </div>
+        <div class="grid2">
+          <div class="card">
+            <div class="card-head"><h3>Analógicos</h3><div class="seg" id="stickSeg"><button data-s="Left" class="on">Esquerdo</button><button data-s="Right">Direito</button></div></div>
+            <div style="display:flex;gap:16px;align-items:center">
+              <div class="stickviz big" id="stickPrev"><div class="p raw"></div><div class="p"></div></div>
+              <div style="flex:1;font-size:13px" class="muted">Ponto cinza: o que o controle lê. Ponto azul: o que o jogo recebe com seus ajustes.</div>
+            </div>
+            <div id="stickSettings"></div>
+          </div>
+          <div class="card">
+            <div class="card-head"><h3>Gatilhos L2 / R2</h3></div>
+            <div id="trigSettings"></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head"><h3>Botões</h3><span class="muted" style="font-size:13px">Escolha o que cada botão faz. Toque em <b>turbo</b> para disparo rápido.</span></div>
+          <div class="remap" id="remap"></div>
+          <div id="turboSet"></div>
+        </div>
+        <div class="grid2">
+          <div class="card">
+            <div class="card-head"><h3>Giroscópio</h3></div>
+            <div class="seg wide" id="gyroSeg"></div>
+            <div id="gyroSettings"></div>
+          </div>
+          <div class="card">
+            <div class="card-head"><h3>Luz, vibração e touchpad</h3></div>
+            <div id="miscSettings"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= TESTAR ================= -->
+      <section class="page" id="p-test">
+        <div class="card" id="testEmpty"><div class="empty"><svg fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><use href="#i-pad"/></svg><h2>Nenhum controle</h2><p class="muted">Conecte um controle para ver tudo ao vivo.</p></div></div>
+        <div id="testBody" style="display:none;flex-direction:column;gap:14px">
+          <div class="card"><div class="card-head"><h3 id="testName">Controle</h3><select class="inp" id="testPick"></select><button class="btn" id="testRumble"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><use href="#i-vib"/></svg>Vibrar</button></div>
+            <svg class="padsvg" viewBox="0 0 520 290" id="padSvg"></svg>
+          </div>
+          <div class="tester">
+            <div class="card">
+              <div class="label">Analógicos (cinza = controle, azul = jogo)</div>
+              <div style="display:flex;gap:20px;justify-content:center;margin-top:10px">
+                <div style="text-align:center"><div class="stickviz big" id="tL"><div class="p raw"></div><div class="p"></div></div><div class="num muted" id="tLv" style="margin-top:6px;font-size:12px">0 / 0</div></div>
+                <div style="text-align:center"><div class="stickviz big" id="tR"><div class="p raw"></div><div class="p"></div></div><div class="num muted" id="tRv" style="margin-top:6px;font-size:12px">0 / 0</div></div>
+              </div>
+              <div class="trig" style="margin-top:14px">
+                <div class="tbar">L2<div class="bar"><div id="tL2"></div></div><span class="num" id="tL2v">0%</span></div>
+                <div class="tbar">R2<div class="bar"><div id="tR2"></div></div><span class="num" id="tR2v">0%</span></div>
+              </div>
+            </div>
+            <div class="card">
+              <div class="label">Movimento</div>
+              <div class="sensors" style="margin-top:8px">
+                <div class="stat"><span class="label">Giro X</span><span class="v" id="gx">0</span><small>°/s</small></div>
+                <div class="stat"><span class="label">Giro Y</span><span class="v" id="gy">0</span><small>°/s</small></div>
+                <div class="stat"><span class="label">Giro Z</span><span class="v" id="gz">0</span><small>°/s</small></div>
+                <div class="stat"><span class="label">Acel X</span><span class="v" id="ax">0</span><small>m/s²</small></div>
+                <div class="stat"><span class="label">Acel Y</span><span class="v" id="ay">0</span><small>m/s²</small></div>
+                <div class="stat"><span class="label">Acel Z</span><span class="v" id="az">0</span><small>m/s²</small></div>
+              </div>
+              <canvas class="graph" id="graph" width="600" height="120" style="margin-top:10px"></canvas>
+              <div class="label" style="margin-top:12px">Touchpad</div>
+              <div class="touchpad" id="touchpad" style="margin-top:6px"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= BLUETOOTH ================= -->
+      <section class="page" id="p-bt">
+        <div class="card hero" id="btRadio"></div>
+        <div class="grid2">
+          <div class="card">
+            <div class="card-head"><h2>DualShock 4 / DualSense</h2></div>
+            <ol class="howto">
+              <li>Desconecte o cabo. Segure <kbd>SHARE</kbd> + <kbd>PS</kbd> até a luz piscar rápido (duas piscadas).</li>
+              <li>Clique em <b>Procurar controles</b>. O BUGjoy pareia sozinho, sem PIN.</li>
+              <li>Pronto: aperte <kbd>PS</kbd> nas próximas vezes para conectar.</li>
+            </ol>
+            <div class="btns"><button class="btn primary" id="btScan"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><use href="#i-search"/></svg>Procurar controles</button><button class="btn" data-open="ms-settings:bluetooth">Configurações do Windows</button></div>
+            <div class="list" id="btList" style="margin-top:12px"></div>
+          </div>
+          <div class="card">
+            <div class="card-head"><h2>DualShock 3 (PS3)</h2></div>
+            <div class="list" id="ds3Checks"></div>
+            <ol class="howto" style="margin-top:12px">
+              <li>Conecte o DualShock 3 no PC com um <b>cabo mini-USB de dados</b>.</li>
+              <li>Espere 3 segundos: o driver grava o endereço do Bluetooth do PC no controle sozinho.</li>
+              <li>Tire o cabo e aperte <kbd>PS</kbd>. As luzes param de piscar quando conectar.</li>
+            </ol>
+            <div class="btns"><button class="btn" id="ds3Fix">Reaplicar configuração do DS3</button></div>
+          </div>
+        </div>
+        <div class="card" id="btDedicated" style="margin-top:16px"></div>
+      </section>
+
+      <!-- ================= DRIVERS ================= -->
+      <section class="page" id="p-drivers">
+        <div id="drvBanners"></div>
+        <div class="card special">
+          <div class="card-head"><svg width="28" height="28" fill="none" stroke="var(--red)" stroke-width="2" stroke-linecap="round"><use href="#i-zap"/></svg><h2>Instalação automática</h2></div>
+          <p class="muted">O BUGjoy baixa os drivers oficiais (direto do GitHub dos autores), confere o hash SHA-256/SHA-512 de cada arquivo e instala tudo em silêncio. O Windows pede permissão de administrador uma vez.</p>
+          <div class="btns"><button class="btn primary big" id="autoInstall">Instalar o que falta</button><button class="btn" id="drvRefresh">Verificar de novo</button></div>
+          <div class="logbox" id="instLog"></div>
+        </div>
+        <div class="card">
+          <div class="label">Controles detectados no PC</div>
+          <div class="list" id="detected"></div>
+        </div>
+        <div class="card">
+          <div class="card-head"><h3>Componentes</h3><button class="btn" id="instSel">Instalar selecionados</button></div>
+          <div class="list" id="comps"></div>
+        </div>
+        <div class="card">
+          <div class="card-head"><svg width="22" height="22" fill="none" stroke="var(--blue)" stroke-width="2" stroke-linecap="round"><use href="#i-shield"/></svg><h3>Modo exclusivo (HidHide)</h3></div>
+          <p class="muted">Esconde o controle original dos jogos para eles verem só o controle do BUGjoy — sem botões apertados em dobro. O controle volta ao normal quando você clicar em liberar.</p>
+          <div class="btns"><button class="btn primary" id="hideNow">Esconder controles agora</button><button class="btn" id="unhide">Liberar controles originais</button><button class="btn" data-open="joy.cpl">Teste do Windows (joy.cpl)</button></div>
+        </div>
+      </section>
+
+      <!-- ================= AJUSTES ================= -->
+      <section class="page" id="p-settings">
+        <div class="grid2">
+          <div class="card" id="appSettings"><div class="label">Aplicativo</div></div>
+          <div class="card" id="appSettings2"><div class="label">Recursos</div></div>
+        </div>
+        <div class="card">
+          <div class="label">Sobre</div>
+          <p><b style="font-family:var(--display);font-size:18px">BUG<span style="color:var(--red)">joy</span></b> <span class="num muted" id="ver2"></span> — controles de PS3 e PS4 no PC com volante por movimento.</p>
+          <p class="muted" style="font-size:13px">Usa drivers livres de Nefarius (ViGEmBus, HidHide, DsHidMini, BthPS3) e a biblioteca SDL3. Licenças na pasta <span class="mono">licencas</span>.</p>
+          <div class="btns"><button class="btn" data-open="logs">Abrir pasta de registros</button><button class="btn" data-open="devmgmt">Gerenciador de dispositivos</button></div>
+          <div class="brand-wrap">
+            <footer class="brand">
+              <div class="brand-banner">
+                <img src="robin-bug.webp" alt="Robin Bug, personagem de capuz com rosto de LED sorrindo, segurando uma lupa diante do computador">
+                <div class="cap"><b>Robin <em>Bug</em> — @eusourobinbug! 🎭🏹</b><span>Criado por Robin Bug</span></div>
+              </div>
+              <div class="label soc-group">Redes</div>
+              <div class="socials" id="socMain"></div>
+              <div class="label soc-group">Fóruns e comunidades</div>
+              <div class="socials" id="socForum"></div>
+              <p class="sig">BUGjoy · por Robin Bug — @eusourobinbug</p>
+            </footer>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="welcome">
+  <div class="card">
+    <div class="card-head"><svg width="40" height="40" viewBox="0 0 34 34"><rect x="1" y="1" width="32" height="32" rx="9" fill="none" stroke="var(--red)" stroke-width="2"/><path d="M10 14h3M21 14h3" stroke="var(--blue)" stroke-width="2.6" stroke-linecap="round"/><path d="M10 20c3 4 11 4 14 0" fill="none" stroke="var(--red)" stroke-width="2.6" stroke-linecap="round"/></svg><div><h1>Bem-vindo ao BUG<span style="color:var(--red)">joy</span></h1><span class="muted">Vamos deixar seu controle pronto em 1 clique.</span></div></div>
+    <div class="label">Quais controles você vai usar?</div>
+    <div class="grid2" style="margin-top:8px" id="wPick">
+      <button class="pbtn blue" data-k="ps4"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><use href="#i-pad"/></svg><div><b>PS4 / PS5</b><small>DualShock 4 ou DualSense</small></div></button>
+      <button class="pbtn" data-k="ps3"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><use href="#i-pad"/></svg><div><b>PS3</b><small>DualShock 3 / SIXAXIS</small></div></button>
+    </div>
+    <div class="set" style="margin-top:8px"><div>Usar o PS3 sem fio (Bluetooth)<small>Instala o BthPS3. Precisa de Bluetooth no PC.</small></div><button class="switch on" id="wBt"></button></div>
+    <div class="label" style="margin-top:10px">Será instalado</div>
+    <div class="list" id="wList" style="margin-top:6px"></div>
+    <div class="btns" style="margin-top:16px"><button class="btn primary big" id="wGo">Instalar e começar</button><button class="btn" id="wSkip">Agora não</button></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>

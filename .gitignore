@@ -1,0 +1,36 @@
+# Gerados pelo build (baixados/compilados localmente)
+deps/
+dist/
+bin/
+obj/
+*.exe
+*.dll
+*.zip
+*.nupkg
+*.pdb
+*.ico
+
+# Versões antigas e rascunhos locais
+_antigo/
+
+# Registros e configurações locais do usuário
+*.log
+config.json
+profiles.json
+
+# Segredos e ambiente local
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.pfx
+*.jks
+*.keystore
+
+# Sistema e editores
+Thumbs.db
+Desktop.ini
+.vs/
+.vscode/
+.idea/
